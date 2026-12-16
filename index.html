@@ -299,6 +299,34 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 .hero-portrait img{display:block; width:100%; height:auto; aspect-ratio:560/414; object-fit:cover;}
 .hero-emoji{display:none;}
 @media(max-width:640px){ .hero-portrait{width:104px;} }
+
+/* ===== The Snag Tag fixes 2026-12-16: calmer, lighter, easier to read ===== */
+body{font-size:16px}
+.check-title{font-size:15.5px}
+.detail-value,.tip-text{font-size:15px;line-height:1.6}
+.measurement-box{font-size:13.5px}
+.zone-header-text p{font-size:14.5px}
+.legend-item{font-size:12.5px}
+.detail-label,.check-num,.check-risk{font-size:11px}
+.modal-body{font-size:15px}
+.zone-tab{font-size:14px}
+.btn{font-size:14px}
+.module-card .m-age{font-size:12.5px}
+.zone-disclaimer{font-size:12.5px}
+body[data-mode="light"] .topbar{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line)}
+body[data-mode="light"] .topbar :where(.topbar-tagline){color:var(--ink-soft)}
+body[data-mode="light"] .tool-btn{background:var(--tile);border-color:var(--line);color:var(--ink)}
+body[data-mode="light"] .progress-pill span{color:var(--ink)}
+body[data-mode="light"] .hero{background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+body[data-mode="light"] .hero :where([class^="hero-"],[class*=" hero-"]){color:var(--ink-mid)}
+body[data-mode="light"] .hero-title{color:var(--ink)}
+body[data-mode="light"] .hero-badge{color:var(--accent-dark)}
+body[data-mode="light"] .footer{background:var(--surface-2);color:var(--ink-soft)}
+body[data-mode="light"] .footer strong{color:var(--ink)}
+#btn-seller{display:none}
+body.seller-on #btn-seller{display:inline-block}
+@media(max-width:600px){.float-nav{right:10px;bottom:14px}.float-nav .float-btn:not(:first-child){display:none}.float-btn{width:38px;height:38px;font-size:16px}}
+#tst-safe .box .big{font-size:17px;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.4}
 </style>
 </head>
 <body data-mode="light">
@@ -465,7 +493,7 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 // I18N - UI language packs (check content is provided in English, per UK/HSE source guidance)
 // ═══════════════════════════════════════════
 const I18N = {
-en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'Infant Safety - 0 to 12 Months',heroSub:'84 evidence-based safety checks across 6 zones · Protecting life from day one',bz1:'Sleep & SIDS',bz2:'Feeding & Weaning',bz3:'Bath Safety',bz4:'Bonding & Safeguarding',bz5:'Outdoors',bz6:'Car & Travel',overallProgress:'Overall Progress',ofWord:'of',z1:'Bedroom & Sleep',z2:'Kitchen & Feeding',z3:'Bathroom & Bathing',z4:'Emotional & Safeguarding',z5:'Outdoor & Community',z6:'Car & Travel',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. SIDS, honey, choking, car seat, bath…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards & Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - your home is SafeLife certified! Print your checklist as a keepsake.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately, or as the full 12-module bundle.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational and does not replace professional medical advice. Always consult your midwife, health visitor, or GP.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified UK guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded'}
+en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'Infant Safety - 0 to 12 Months',heroSub:'84 evidence-based safety checks across 6 zones · Protecting life from day one',bz1:'Sleep & SIDS',bz2:'Feeding & Weaning',bz3:'Bath Safety',bz4:'Bonding & Safeguarding',bz5:'Outdoors',bz6:'Car & Travel',overallProgress:'Overall Progress',ofWord:'of',z1:'Bedroom & Sleep',z2:'Kitchen & Feeding',z3:'Bathroom & Bathing',z4:'Emotional & Safeguarding',z5:'Outdoor & Community',z6:'Car & Travel',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. SIDS, honey, choking, car seat, bath…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards & Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - your home is SafeLife certified! Print your checklist as a keepsake.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational and does not replace professional medical advice. Always consult your midwife, health visitor, or GP.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified UK guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded'}
 };
 
 // ═══════════════════════════════════════════
@@ -480,7 +508,7 @@ const ZONES = [
         who:'All parents and carers of infants 0–12 months',
         what:'Placing a baby to sleep in any position other than on their back (supine) on a flat, firm surface',
         where:'Cot, Moses basket, pram carrycot, or any sleep surface',
-        why:'The "Back to Sleep" campaign has reduced SIDS deaths by over 80% since the 1990s. Prone and side sleeping significantly increase suffocation and overheating risk. SIDS remains a leading cause of death in infants aged 1–12 months worldwide.',
+        why:'The "Back to Sleep" campaign led to a large fall in SIDS in many countries (AAP, NHS). Prone and side sleeping significantly increase suffocation and overheating risk. SIDS remains a leading cause of death in infants aged 1–12 months worldwide.',
         how:'Always place baby on their back with feet at the foot of the cot (feet-to-foot). Once baby can roll both ways independently (typically 6+ months) you may leave them in any position they naturally adopt - but always start them on their back.',
         measurement:'NHS Safe Sleep guidance; Lullaby Trust "Safer Sleep for Babies" 2024; WHO recommendation; feet-to-foot = feet touching the bottom of the cot.',
         example:'A 6-week-old placed on their side during a night feed falls into prone position. With no head control, their airway is compromised - a critical SIDS risk.',
@@ -500,7 +528,7 @@ const ZONES = [
         who:'All parents and carers of infants under 12 months',
         what:'Pillows, duvets, bumpers, positioning wedges, toys, or loose bedding in the sleep space',
         where:'Cot, Moses basket, co-sleeper, pram carrycot',
-        why:'Soft objects in the sleep environment are implicated in up to 69% of sleep-related infant deaths (AAP 2022). Cot bumpers are now known to cause suffocation and strangulation. AAP and Lullaby Trust advise a completely clear sleep space.',
+        why:'Soft objects in the sleep space are a known risk factor in sleep-related infant deaths (AAP 2022). Cot bumpers are now known to cause suffocation and strangulation. AAP and Lullaby Trust advise a completely clear sleep space.',
         how:'The only items in the sleep space should be: the mattress, a fitted sheet, and baby. No pillows, no duvets, no bumpers, no stuffed animals. A sleeping bag (tog-rated for room temperature) replaces loose blankets.',
         measurement:'AAP Safe Sleep Policy Statement 2022; Lullaby Trust safer sleep guidance 2024; CPSC cot bumper ban 2022 (reference for policy context).',
         example:'A relative adds a padded cot bumper "to stop draughts." The 3-month-old rolls and presses their face against it - suffocation risk.',
@@ -560,7 +588,7 @@ const ZONES = [
         who:'Both parents and any night-time carer',
         what:'Providing night care for an infant while under the influence of alcohol, sedating medication, or recreational drugs',
         where:'Home night-care environment',
-        why:'Alcohol and drug use severely impairs parental arousal response to infant distress. Even one unit of alcohol doubles the risk of an accidental overlay death (Fleming et al., BMJ 2015).',
+        why:'Alcohol and drug use severely impairs parental arousal response to infant distress. Any alcohol greatly raises the risk when a baby shares a sleep surface with an adult (AAP, NHS).',
         how:'Never bed-share or undertake sole night care if you have consumed any alcohol, sedating antihistamines, sleeping tablets, or recreational drugs. Arrange for a sober carer to cover if needed.',
         measurement:'Fleming et al. BMJ 2015 (alcohol and SIDS); national alcohol guidance (max 14 units/week is a common standard).',
         example:'A father has two glasses of wine and then takes the night feed - falls asleep in the armchair with the baby, who is found face-down in the crook of his arm.',
@@ -593,7 +621,7 @@ const ZONES = [
         why:'Entrapment between a bed rail and mattress is a known cause of infant death. BS EN 1929-1 specifies dimensions to prevent head entrapment. The Lullaby Trust notes bed rails do not make co-sleeping safe for babies under 12 months.',
         how:'If using a bed rail, ensure it complies with BS EN 1929-1:2011. Follow fitting instructions exactly - check gap between rail and mattress (must be 0mm). For babies under 12 months, a bedside cot (next-to-me) is safer.',
         measurement:'BS EN 1929-1:2011 (bed rails for domestic use); gap between mattress and rail must be 0mm; ROSPA guidance on bed rails.',
-        example:'A standard adult bed rail is fitted to a thick memory foam mattress - the mattress compresses away from the rail during the night, creating a 5cm (2 in) fatal gap.',
+        example:'A standard adult bed rail is fitted to a thick memory foam mattress - the mattress compresses away from the rail during the night, creating a 5 cm (2 in) dangerous gap.',
         tip:'For babies under 12 months, consider a bedside crib (next-to-me cot) that attaches to your bed - closeness without entrapment risk.' },
 
       { id:'i13', num:'I13', risk:'high', title:'Window Safety in Sleep Room',
@@ -790,7 +818,7 @@ const ZONES = [
         who:'All parents using bath seats, rings, or inflatable supports',
         what:'Using a bath seat or ring as a safety device allowing the parent to step away',
         where:'Bathroom - bath',
-        why:'Bath seats, rings, and inflatable supports are COMFORT devices, not safety devices. They can tip over, allowing baby to fall face-down in the water. Multiple drowning deaths have been linked to false security of bath seats.',
+        why:'Bath seats, rings, and inflatable supports are COMFORT devices, not safety devices. They can tip over, allowing baby to fall face-down in the water. Bath seats can give a false sense of security - never leave a baby in one, even for a moment (US CPSC).',
         how:'If you use a bath seat or support, you must still maintain full physical supervision - within arm\'s reach at all times. Never use a bath seat as a substitute for supervision.',
         measurement:'CAPT bath seat guidance; CPSC (US) multiple recalls of bath seats; Lullaby Trust bath safety guidance.',
         example:'A parent uses a rubber bath ring and considers it safe to leave the bathroom for 30 seconds. The ring tips sideways, baby falls face-down.',
@@ -995,7 +1023,7 @@ const ZONES = [
         who:'All parents using slings, carriers, or wraps',
         what:'Incorrect babywearing position - particularly chin-to-chest (C-curve) airway restriction and fabric covering face',
         where:'Any environment where a carrier is used',
-        why:'Multiple infant deaths worldwide have been linked to incorrect sling use. The main risks are positional asphyxia (airway blocked by chin-to-chest), suffocation from fabric covering face, and overheating.',
+        why:'Incorrect sling use is a known suffocation risk for young babies (US CPSC). The main risks are positional asphyxia (airway blocked by chin-to-chest), suffocation from fabric covering face, and overheating.',
         how:'Follow TICKS guidelines: Tight; In view at all times; Close enough to kiss; Keep chin off chest; Supported back. Ensure baby\'s face is visible and uncovered at all times. Never use a sling when cooking, cycling, or in a vehicle.',
         measurement:'OPSS sling safety notices; TICKS guidelines (UK sling libraries); Consortium of UK Sling Libraries: slinglibrary.com.',
         example:'A parent uses a ring sling and the baby\'s head drops forward (chin to chest) while they sleep. The airway is restricted. Parent doesn\'t notice as they do housework.',
@@ -1110,7 +1138,7 @@ const ZONES = [
         who:'All parents with driveways or who park on residential streets',
         what:'Low-speed vehicle reversing incidents in the driveway - a significant cause of death in children under 5',
         where:'Home driveway, residential parking areas',
-        why:'Over-run incidents kill or seriously injure children every year, in every country. Children move faster than expected and are invisible in most vehicle rear-view mirrors.',
+        why:'Low-speed reversing incidents are a known, preventable cause of serious injury to young children. Children move faster than expected and are invisible in most vehicle rear-view mirrors.',
         how:'Never leave an infant unattended in a driveway or near a parked vehicle. Always know where all children are before moving a vehicle. Fit rear-view camera if possible. Walk the driveway before getting in.',
         measurement:'CAPT driveway safety; Government Road Safety research; THINK! Campaign driveway safety.',
         example:'A parent reverses off the driveway at 7am and doesn\'t check the immediate rear of the car - a toddler sibling has followed the baby in the pram around the front.',
@@ -1120,7 +1148,7 @@ const ZONES = [
         who:'All parents using buses, trains, or the underground with a pram or pushchair',
         what:'Pram and pushchair instability on moving transport - risk of rolling, tipping, or being struck',
         where:'Bus, train, underground, tram',
-        why:'Unbraked pushchairs on buses and trains can roll in sudden braking. Several infant injuries and fatalities have occurred from pushchair incidents on public transport.',
+        why:'Unbraked pushchairs on buses and trains can roll in sudden braking. Pushchair incidents on public transport are a known cause of infant injury.',
         how:'Always apply pram brake on public transport. Keep hands on pram at all times. On buses: keep hands on pram handle at all times. On escalators with a pram: use the lift.',
         measurement:'Public-transport authority pushchair safety guidance; BS EN 1888 brake requirements; "Baby on Board" badge schemes.',
         example:'A parent boards a bus with a pushchair and sits down, releasing their grip. The bus brakes sharply. The unbraked pushchair rolls the length of the bus.',
@@ -1133,7 +1161,7 @@ const ZONES = [
         why:'Newborns have only maternal antibody immunity (waning from 6 weeks). Whooping cough (pertussis) is a serious risk before immunisations. RSV can be life-threatening in young infants.',
         how:'Limit large crowd exposure in the first 8 weeks. Ask family and friends to wash hands before holding baby. Avoid contact with anyone who has a cough, cold, or rash. Maternal pertussis vaccination in pregnancy is crucial.',
         measurement:'NHS pertussis in pregnancy vaccination; UKHSA RSV guidance; PHE immunisation schedule; Group B Strep Support: gbss.org.uk.',
-        example:'A 4-week-old attends a large family gathering, handled by multiple relatives. By 6 weeks, baby has whooping cough - a near-fatal illness in a newborn.',
+        example:'A 4-week-old attends a large family gathering, handled by multiple relatives. By 6 weeks, baby has whooping cough - a serious illness in a young baby.',
         tip:'Tell visitors your house rule for the first 8 weeks: wash hands before touching the baby. Provide hand sanitiser at the door. Most people are happy to comply when they understand why.' },
 
       { id:'i65', num:'I65', risk:'medium', title:'Smoke Exposure Outdoors',
@@ -1475,7 +1503,7 @@ function renderAll(){
     const bExpand = document.createElement('button'); bExpand.className='btn btn-outline'; bExpand.textContent=t('expandAll');
     const bCollapse = document.createElement('button'); bCollapse.className='btn btn-outline'; bCollapse.textContent=t('collapseAll');
     const bUnmark = document.createElement('button'); bUnmark.className='btn btn-outline'; bUnmark.textContent=t('unmarkAll');
-    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');
+    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');bMark.hidden=true;
     actions.append(bExpand,bCollapse,bUnmark,bMark);
     panel.appendChild(actions);
     const list = document.createElement('div');
@@ -2104,5 +2132,6 @@ window.TST_SAFE={id:'ncu3846d',accent:'#6E7F6A',backup:function(){document.getEl
 </script>
 <!-- ===== end Data Safety Notice ===== -->
 
+<script>/* Snag Tag 2026-12-16: seller tools only with #seller in the link */try{if(location.hash==='#seller')document.body.classList.add('seller-on')}catch(e){}</script>
 </body>
 </html>
